@@ -1,5 +1,3 @@
-# Installation
-Only tested on Ubuntu.
 ## Prerequisite
 1. [VirtualBox](https://www.virtualbox.org/wiki/Downloads)
 2. [Vagrant](http://www.vagrantup.com/downloads.html)
